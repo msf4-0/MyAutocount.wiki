@@ -14,7 +14,7 @@ There are five parameters defined in the JSON file:
 
 *Note*: After changing any value in the configuration file, the REST API server needs to restart.
 
-To restart REST API server:
+## To restart REST API server:
 1. Go to Windows Services.
 - `Win + R > services.msc`
 
