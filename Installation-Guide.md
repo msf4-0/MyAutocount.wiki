@@ -1,7 +1,3 @@
-# MyAutocount
-
-This program contains C# functions that used to perform Autocount CRUD operations, REST API server and Windows service.
-
 1. Clone the repository from Github.
 - `git clone https://github.com/msf4-0/MyAutocount`
 
