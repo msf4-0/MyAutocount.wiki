@@ -22,3 +22,4 @@ There are five parameters defined in the JSON file:
 
 ![image](https://user-images.githubusercontent.com/69132663/190700210-847c7daa-c8d2-46fe-bb49-7495aa243f29.png)
 
+*Note*: If you make any changes to IP Address and port, you should also modify respective parameters under Autocount settings in ERPNext to take effect.
